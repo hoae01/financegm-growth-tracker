@@ -1,6 +1,8 @@
 # FinanceGM — 30-Day Launch Cockpit
 
-Trang web quản lý kế hoạch thực thi **30 ngày** cho **FinanceGM (ACCA P2 SBR — Founding Cohort)**, hoạt động hoàn toàn offline trên trình duyệt với `localStorage`.
+**🚀 Mở ứng dụng ngay:** [https://hoae01.github.io/financegm-growth-tracker/](https://hoae01.github.io/financegm-growth-tracker/)
+
+Trang web quản lý kế hoạch thực thi **30 ngày** cho **FinanceGM (ACCA P2 SBR — Founding Cohort)**, hoạt động hoàn toàn trên trình duyệt với `localStorage`.
 
 ## Cấu trúc dự án
 
