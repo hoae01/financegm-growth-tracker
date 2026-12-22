@@ -1,0 +1,15 @@
+# Office temporary lock files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local exported backups (may contain real customer/CRM data)
+*_Backup_*.json
+FinanceGM_*.csv
